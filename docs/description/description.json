@@ -79,7 +79,7 @@
   },
   {
     "patternId": "Execute",
-    "title": "Execute",
+    "title": "Possible Command Injection",
     "description": "Finds instances of possible command injection",
     "timeToFix": 20
   },
@@ -259,7 +259,7 @@
   },
   {
     "patternId": "SQL",
-    "title": "SQL",
+    "title": "SQL Injection",
     "description": "Check for SQL injection",
     "timeToFix": 20
   },
