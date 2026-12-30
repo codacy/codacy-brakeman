@@ -1,415 +1,415 @@
 [
   {
     "patternId": "BasicAuth",
-    "title": "Checks for the use of http_basic_authenticate_with",
+    "title": "Basic Auth",
     "description": "Checks for the use of http_basic_authenticate_with",
     "timeToFix": 20
   },
   {
     "patternId": "BasicAuthTimingAttack",
-    "title": "Check for timing attack in basic auth (CVE-2015-7576)",
+    "title": "Basic Auth Timing Attack",
     "description": "Check for timing attack in basic auth (CVE-2015-7576)",
     "timeToFix": 20
   },
   {
     "patternId": "ContentTag",
-    "title": "Checks for XSS in calls to content_tag",
+    "title": "Content Tag",
     "description": "Checks for XSS in calls to content_tag",
     "timeToFix": 20
   },
   {
     "patternId": "CreateWith",
-    "title": "Checks for strong params bypass in CVE-2014-3514",
+    "title": "Create With",
     "description": "Checks for strong params bypass in CVE-2014-3514",
     "timeToFix": 20
   },
   {
     "patternId": "CrossSiteScripting",
-    "title": "Checks for unescaped output in views",
+    "title": "Cross Site Scripting",
     "description": "Checks for unescaped output in views",
     "timeToFix": 20
   },
   {
     "patternId": "DefaultRoutes",
-    "title": "Checks for default routes",
+    "title": "Default Routes",
     "description": "Checks for default routes",
     "timeToFix": 20
   },
   {
     "patternId": "Deserialize",
-    "title": "Checks for unsafe deserialization of objects",
+    "title": "Deserialize",
     "description": "Checks for unsafe deserialization of objects",
     "timeToFix": 20
   },
   {
     "patternId": "DetailedExceptions",
-    "title": "Checks for information disclosure displayed via detailed exceptions",
+    "title": "Detailed Exceptions",
     "description": "Checks for information disclosure displayed via detailed exceptions",
     "timeToFix": 20
   },
   {
     "patternId": "DigestDoS",
-    "title": "Checks for digest authentication DoS vulnerability",
+    "title": "Digest DoS",
     "description": "Checks for digest authentication DoS vulnerability",
     "timeToFix": 20
   },
   {
     "patternId": "DivideByZero",
-    "title": "Warns on potential division by zero",
+    "title": "Divide By Zero",
     "description": "Warns on potential division by zero",
     "timeToFix": 20
   },
   {
     "patternId": "DynamicFinders",
-    "title": "Check unsafe usage of find_by_*",
+    "title": "Dynamic Finders",
     "description": "Check unsafe usage of find_by_*",
     "timeToFix": 20
   },
   {
     "patternId": "EscapeFunction",
-    "title": "Checks for versions before 2.3.14 which have a vulnerable escape method",
+    "title": "Escape Function",
     "description": "Checks for versions before 2.3.14 which have a vulnerable escape method",
     "timeToFix": 20
   },
   {
     "patternId": "Evaluation",
-    "title": "Searches for evaluation of user input",
+    "title": "Evaluation",
     "description": "Searches for evaluation of user input",
     "timeToFix": 20
   },
   {
     "patternId": "Execute",
-    "title": "Finds instances of possible command injection",
+    "title": "Possible Command Injection",
     "description": "Finds instances of possible command injection",
     "timeToFix": 20
   },
   {
     "patternId": "FileAccess",
-    "title": "Finds possible file access using user input",
+    "title": "File Access",
     "description": "Finds possible file access using user input",
     "timeToFix": 20
   },
   {
     "patternId": "FileDisclosure",
-    "title": "Checks for versions with file existence disclosure vulnerability",
+    "title": "File Disclosure",
     "description": "Checks for versions with file existence disclosure vulnerability",
     "timeToFix": 20
   },
   {
     "patternId": "FilterSkipping",
-    "title": "Checks for versions 3.0-3.0.9 which had a vulnerability in filters",
+    "title": "Filter Skipping",
     "description": "Checks for versions 3.0-3.0.9 which had a vulnerability in filters",
     "timeToFix": 20
   },
   {
     "patternId": "ForgerySetting",
-    "title": "Verifies that protect_from_forgery is enabled in direct subclasses of ActionController::Base",
+    "title": "Forgery Setting",
     "description": "Verifies that protect_from_forgery is enabled in direct subclasses of ActionController::Base",
     "timeToFix": 20
   },
   {
     "patternId": "HeaderDoS",
-    "title": "Checks for header DoS (CVE-2013-6414)",
+    "title": "Header DoS",
     "description": "Checks for header DoS (CVE-2013-6414)",
     "timeToFix": 20
   },
   {
     "patternId": "I18nXSS",
-    "title": "Checks for i18n XSS (CVE-2013-4491)",
+    "title": "I18n XSS",
     "description": "Checks for i18n XSS (CVE-2013-4491)",
     "timeToFix": 20
   },
   {
     "patternId": "JRubyXML",
-    "title": "Checks for versions with JRuby XML parsing backend",
+    "title": "JRuby XML",
     "description": "Checks for versions with JRuby XML parsing backend",
     "timeToFix": 20
   },
   {
     "patternId": "JSONEncoding",
-    "title": "Checks for missing JSON encoding (CVE-2015-3226)",
+    "title": "JSON Encoding",
     "description": "Checks for missing JSON encoding (CVE-2015-3226)",
     "timeToFix": 20
   },
   {
     "patternId": "JSONParsing",
-    "title": "Checks for JSON parsing vulnerabilities CVE-2013-0333 and CVE-2013-0269",
+    "title": "JSON Parsing",
     "description": "Checks for JSON parsing vulnerabilities CVE-2013-0333 and CVE-2013-0269",
     "timeToFix": 20
   },
   {
     "patternId": "LinkTo",
-    "title": "Checks for XSS in link_to in versions before 3.0",
+    "title": "Link To",
     "description": "Checks for XSS in link_to in versions before 3.0",
     "timeToFix": 20
   },
   {
     "patternId": "LinkToHref",
-    "title": "Checks to see if values used for hrefs are sanitized using a :url_safe_method to protect against javascript:/data: XSS",
+    "title": "Link To Href",
     "description": "Checks to see if values used for hrefs are sanitized using a :url_safe_method to protect against javascript:/data: XSS",
     "timeToFix": 20
   },
   {
     "patternId": "MailTo",
-    "title": "Checks for mail_to XSS vulnerability in certain versions",
+    "title": "Mail To",
     "description": "Checks for mail_to XSS vulnerability in certain versions",
     "timeToFix": 20
   },
   {
     "patternId": "MassAssignment",
-    "title": "Finds instances of mass assignment",
+    "title": "Mass Assignment",
     "description": "Finds instances of mass assignment",
     "timeToFix": 20
   },
   {
     "patternId": "MimeTypeDoS",
-    "title": "Checks for mime type denial of service (CVE-2016-0751)",
+    "title": "Mime Type DoS",
     "description": "Checks for mime type denial of service (CVE-2016-0751)",
     "timeToFix": 20
   },
   {
     "patternId": "ModelAttrAccessible",
-    "title": "Reports models which have dangerous attributes defined under the attr_accessible whitelist.",
+    "title": "Model Attr Accessible",
     "description": "Reports models which have dangerous attributes defined under the attr_accessible whitelist.",
     "timeToFix": 20
   },
   {
     "patternId": "ModelAttributes",
-    "title": "Reports models which do not use attr_restricted and warns on models that use attr_protected",
+    "title": "Model Attributes",
     "description": "Reports models which do not use attr_restricted and warns on models that use attr_protected",
     "timeToFix": 20
   },
   {
     "patternId": "ModelSerialize",
-    "title": "Report uses of serialize in versions vulnerable to CVE-2013-0277",
+    "title": "Model Serialize",
     "description": "Report uses of serialize in versions vulnerable to CVE-2013-0277",
     "timeToFix": 20
   },
   {
     "patternId": "NestedAttributes",
-    "title": "Checks for nested attributes vulnerability in Rails 2.3.9 and 3.0.0",
+    "title": "Nested Attributes",
     "description": "Checks for nested attributes vulnerability in Rails 2.3.9 and 3.0.0",
     "timeToFix": 20
   },
   {
     "patternId": "NestedAttributesBypass",
-    "title": "Checks for nested attributes vulnerability (CVE-2015-7577)",
+    "title": "Nested Attributes Bypass",
     "description": "Checks for nested attributes vulnerability (CVE-2015-7577)",
     "timeToFix": 20
   },
   {
     "patternId": "NumberToCurrency",
-    "title": "Checks for number helpers XSS vulnerabilities in certain versions",
+    "title": "Number To Currency",
     "description": "Checks for number helpers XSS vulnerabilities in certain versions",
     "timeToFix": 20
   },
   {
     "patternId": "PermitAttributes",
-    "title": "Warn on potentially dangerous attributes whitelisted via permit",
+    "title": "Permit Attributes",
     "description": "Warn on potentially dangerous attributes whitelisted via permit",
     "timeToFix": 20
   },
   {
     "patternId": "QuoteTableName",
-    "title": "Checks for quote_table_name vulnerability in versions before 2.3.14 and 3.0.10",
+    "title": "Quote Table Name",
     "description": "Checks for quote_table_name vulnerability in versions before 2.3.14 and 3.0.10",
     "timeToFix": 20
   },
   {
     "patternId": "Redirect",
-    "title": "Looks for calls to redirect_to with user input as arguments",
+    "title": "Redirect",
     "description": "Looks for calls to redirect_to with user input as arguments",
     "timeToFix": 20
   },
   {
     "patternId": "RegexDoS",
-    "title": "Searches regexes including user input",
+    "title": "Regex DoS",
     "description": "Searches regexes including user input",
     "timeToFix": 20
   },
   {
     "patternId": "Render",
-    "title": "Finds calls to render that might allow file access or code execution",
+    "title": "Render",
     "description": "Finds calls to render that might allow file access or code execution",
     "timeToFix": 20
   },
   {
     "patternId": "RenderDoS",
-    "title": "Warn about denial of service with render :text (CVE-2014-0082)",
+    "title": "Render DoS",
     "description": "Warn about denial of service with render :text (CVE-2014-0082)",
     "timeToFix": 20
   },
   {
     "patternId": "RenderInline",
-    "title": "Checks for cross-site scripting in render calls",
+    "title": "Render Inline",
     "description": "Checks for cross-site scripting in render calls",
     "timeToFix": 20
   },
   {
     "patternId": "ResponseSplitting",
-    "title": "Report response splitting in Rails 2.3.0 - 2.3.13",
+    "title": "Response Splitting",
     "description": "Report response splitting in Rails 2.3.0 - 2.3.13",
     "timeToFix": 20
   },
   {
     "patternId": "RouteDoS",
-    "title": "Checks for route DoS (CVE-2015-7581)",
+    "title": "Route DoS",
     "description": "Checks for route DoS (CVE-2015-7581)",
     "timeToFix": 20
   },
   {
     "patternId": "SQL",
-    "title": "Check for SQL injection",
+    "title": "SQL Injection",
     "description": "Check for SQL injection",
     "timeToFix": 20
   },
   {
     "patternId": "SQLCVEs",
-    "title": "Checks for several SQL CVEs",
+    "title": "SQL CVEs",
     "description": "Checks for several SQL CVEs",
     "timeToFix": 20
   },
   {
     "patternId": "SSLVerify",
-    "title": "Checks for OpenSSL::SSL::VERIFY_NONE",
+    "title": "SSL Verify",
     "description": "Checks for OpenSSL::SSL::VERIFY_NONE",
     "timeToFix": 20
   },
   {
     "patternId": "SafeBufferManipulation",
-    "title": "Check for Rails versions with SafeBuffer bug",
+    "title": "Safe Buffer Manipulation",
     "description": "Check for Rails versions with SafeBuffer bug",
     "timeToFix": 20
   },
   {
     "patternId": "SanitizeMethods",
-    "title": "Checks for versions with vulnerable sanitize and sanitize_css",
+    "title": "Sanitize Methods",
     "description": "Checks for versions with vulnerable sanitize and sanitize_css",
     "timeToFix": 20
   },
   {
     "patternId": "Secrets",
-    "title": "Checks for secrets stored in source code",
+    "title": "Secrets",
     "description": "Checks for secrets stored in source code",
     "timeToFix": 20
   },
   {
     "patternId": "SelectTag",
-    "title": "Looks for unsafe uses of select_tag() in some versions of Rails 3.x",
+    "title": "Select Tag",
     "description": "Looks for unsafe uses of select_tag() in some versions of Rails 3.x",
     "timeToFix": 20
   },
   {
     "patternId": "SelectVulnerability",
-    "title": "Looks for unsafe uses of select() helper",
+    "title": "Select Vulnerability",
     "description": "Looks for unsafe uses of select() helper",
     "timeToFix": 20
   },
   {
     "patternId": "Send",
-    "title": "Check for unsafe use of Object#send",
+    "title": "Send",
     "description": "Check for unsafe use of Object#send",
     "timeToFix": 20
   },
   {
     "patternId": "SendFile",
-    "title": "Check for user input in uses of send_file",
+    "title": "Send File",
     "description": "Check for user input in uses of send_file",
     "timeToFix": 20
   },
   {
     "patternId": "SessionManipulation",
-    "title": "Check for user input in session keys",
+    "title": "Session Manipulation",
     "description": "Check for user input in session keys",
     "timeToFix": 20
   },
   {
     "patternId": "SessionSettings",
-    "title": "Checks for session key length and http_only settings",
+    "title": "Session Settings",
     "description": "Checks for session key length and http_only settings",
     "timeToFix": 20
   },
   {
     "patternId": "SimpleFormat",
-    "title": "Checks for simple_format XSS vulnerability (CVE-2013-6416) in certain versions",
+    "title": "Simple Format",
     "description": "Checks for simple_format XSS vulnerability (CVE-2013-6416) in certain versions",
     "timeToFix": 20
   },
   {
     "patternId": "SingleQuotes",
-    "title": "Check for versions which do not escape single quotes (CVE-2012-3464)",
+    "title": "Single Quotes",
     "description": "Check for versions which do not escape single quotes (CVE-2012-3464)",
     "timeToFix": 20
   },
   {
     "patternId": "SkipBeforeFilter",
-    "title": "Warn when skipping CSRF or authentication checks by default",
+    "title": "Skip Before Filter",
     "description": "Warn when skipping CSRF or authentication checks by default",
     "timeToFix": 20
   },
   {
     "patternId": "StripTags",
-    "title": "Report strip_tags vulnerabilities",
+    "title": "Strip Tags",
     "description": "Report strip_tags vulnerabilities",
     "timeToFix": 20
   },
   {
     "patternId": "SymbolDoS",
-    "title": "Checks for symbol denial of service",
+    "title": "Symbol DoS",
     "description": "Checks for symbol denial of service",
     "timeToFix": 20
   },
   {
     "patternId": "SymbolDoSCVE",
-    "title": "Checks for versions with ActiveRecord symbol denial of service vulnerability",
+    "title": "Symbol DoS CVE",
     "description": "Checks for versions with ActiveRecord symbol denial of service vulnerability",
     "timeToFix": 20
   },
   {
     "patternId": "TranslateBug",
-    "title": "Report XSS vulnerability in translate helper",
+    "title": "Translate Bug",
     "description": "Report XSS vulnerability in translate helper",
     "timeToFix": 20
   },
   {
     "patternId": "UnsafeReflection",
-    "title": "Checks for unsafe reflection",
+    "title": "Unsafe Reflection",
     "description": "Checks for unsafe reflection",
     "timeToFix": 20
   },
   {
     "patternId": "UnscopedFind",
-    "title": "Check for unscoped ActiveRecord queries",
+    "title": "Unscoped Find",
     "description": "Check for unscoped ActiveRecord queries",
     "timeToFix": 20
   },
   {
     "patternId": "ValidationRegex",
-    "title": "Report uses of validates_format_of with improper anchors",
+    "title": "Validation Regex",
     "description": "Report uses of validates_format_of with improper anchors",
     "timeToFix": 20
   },
   {
     "patternId": "WeakHash",
-    "title": "Checks for use of weak hashes like MD5",
+    "title": "Weak Hash",
     "description": "Checks for use of weak hashes like MD5",
     "timeToFix": 20
   },
   {
     "patternId": "WithoutProtection",
-    "title": "Check for mass assignment using without_protection",
+    "title": "Without Protection",
     "description": "Check for mass assignment using without_protection",
     "timeToFix": 20
   },
   {
     "patternId": "XMLDoS",
-    "title": "Checks for XML denial of service (CVE-2015-3227)",
+    "title": "XML DoS",
     "description": "Checks for XML denial of service (CVE-2015-3227)",
     "timeToFix": 20
   },
   {
     "patternId": "YAMLParsing",
-    "title": "Checks for YAML parsing vulnerabilities (CVE-2013-0156)",
+    "title": "YAML Parsing",
     "description": "Checks for YAML parsing vulnerabilities (CVE-2013-0156)",
     "timeToFix": 20
   }
